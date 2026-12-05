@@ -14,21 +14,21 @@ Hola, soy **Juan** 👋 Desarrollador Full Stack y fundador de **Zero Digits**. 
   <img src="./assets/process-light.svg" alt="Cómo trabajo: 1. Entender cómo se trabaja hoy. 2. Diseñar datos, roles y flujos. 3. Construir de punta a punta. 4. Operar y mejorar con el uso real." width="100%">
 </picture>
 
-<br><br>
+<br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/projects-dark.svg">
   <img src="./assets/projects-light.svg" alt="En qué estoy ahora: Zero Digits (mi empresa, CEO), Momentum (SaaS para gimnasios, nutriólogos y entrenadores) y Mesa de Servicio SFA (plataforma de tickets del Gobierno de Michoacán, confidencial)." width="100%">
 </picture>
 
-<br><br>
+<br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
   <img src="./assets/stack-light.svg" alt="Stack: Next.js, React, Vue.js, TypeScript, JavaScript, Tailwind CSS, shadcn/ui, Bootstrap, Motion, Laravel, PHP, Sanctum, Spatie Permission, APIs REST, WebPush, PostgreSQL, MySQL, Supabase, Vercel y AWS." width="100%">
 </picture>
 
-<br><br>
+<br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/timeline-dark.svg">
@@ -38,7 +38,7 @@ Hola, soy **Juan** 👋 Desarrollador Full Stack y fundador de **Zero Digits**. 
 <br>
 
 <details>
-<summary>🇺🇸 <b>English</b></summary>
+<summary>🌎 <b>English version</b></summary>
 
 <br>
 
