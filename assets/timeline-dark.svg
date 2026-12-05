@@ -1,60 +1,55 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="Trayectoria: Mega Dulces de los Altos, Telecable, Gobierno de Michoacán, Zero Digits">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Trayectoria: Mega Dulces de los Altos 2020 a 2022, Telecable 2022 a 2023, Gobierno de Michoacán desde 2023 y Zero Digits hoy.">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#121a33"/>
-    </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#14b8a6"/><stop offset="1" stop-color="#6366f1"/>
-    </linearGradient>
-    <linearGradient id="accentU" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="0">
-      <stop offset="0" stop-color="#14b8a6"/><stop offset="1" stop-color="#6366f1"/>
-    </linearGradient>
-    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#ffffff" opacity="0.06"/>
-    </pattern>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0f1e"/><stop offset="1" stop-color="#0f1730"/></linearGradient>
+    <linearGradient id="grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14b8a6"/><stop offset="1" stop-color="#6366f1"/></linearGradient>
+    <linearGradient id="gradU" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="0"><stop offset="0" stop-color="#14b8a6"/><stop offset=".55" stop-color="#6366f1"/></linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#6366f1" stop-opacity=".28"/><stop offset="1" stop-color="#6366f1" stop-opacity="0"/></radialGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#ffffff" opacity=".05"/></pattern>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#000" flood-opacity=".45"/></filter>
     <style>
-      .h1 { font: 700 52px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #f8fafc; }
-      .h2 { font: 700 24px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #f8fafc; }
-      .h3 { font: 650 19px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #f8fafc; }
-      .sub { font: 500 22px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #cbd5e1; }
-      .body { font: 400 15px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #94a3b8; }
-      .tag { font: 400 18px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #94a3b8; }
-      .lbl { font: 600 12px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #64748b; letter-spacing: 1.5px; }
+      .display { font: 800 64px -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Helvetica, Arial, sans-serif; fill: #f1f5f9; letter-spacing: -1.5px; }
+      .lead { font: 700 28px -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Helvetica, Arial, sans-serif; fill: #f1f5f9; letter-spacing: -.4px; }
+      .h2 { font: 700 26px -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Helvetica, Arial, sans-serif; fill: #f1f5f9; letter-spacing: -.3px; }
+      .h3 { font: 650 19px -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Helvetica, Arial, sans-serif; fill: #f1f5f9; }
+      .p { font: 400 16px -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Helvetica, Arial, sans-serif; fill: #94a3b8; }
+      .s { font: 400 14.5px -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Helvetica, Arial, sans-serif; fill: #94a3b8; }
+      .eyebrow { font: 600 12px ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; fill: #64748b; letter-spacing: 1.6px; }
+      .num { font: 700 13px ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; fill: #14b8a6; letter-spacing: 1px; }
+      .stat { font: 800 34px -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Helvetica, Arial, sans-serif; fill: url(#gradU); letter-spacing: -.5px; }
       .chip { fill: #16213a; stroke: #2a3a5c; stroke-width: 1; }
-      .chipt { font: 500 14px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #cbd5e1; }
-      .card { fill: #111a2e; stroke: #1f2a44; stroke-width: 1; }
-      .flow { stroke: url(#accentU); stroke-width: 2; fill: none; stroke-dasharray: 6 8; animation: dash 2.4s linear infinite; }
+      .chipt { font: 500 13.5px -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Helvetica, Arial, sans-serif; fill: #cbd5e1; }
+      .surface { fill: #111a2e; stroke: #1f2a44; stroke-width: 1; }
+      .flow { stroke: url(#gradU); stroke-width: 2; fill: none; stroke-dasharray: 6 8; animation: dash 2.4s linear infinite; }
       @keyframes dash { to { stroke-dashoffset: -28; } }
-      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
-      .tick { fill: url(#accent); }
-      .now { fill: none; stroke: #14b8a6; stroke-width: 2; animation: ring 2.4s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }.now { fill: none; stroke: #14b8a6; stroke-width: 2; animation: ring 2.4s ease-out infinite; transform-box: fill-box; transform-origin: center; }
       @keyframes ring { 0% { opacity: .8; transform: scale(1); } 100% { opacity: 0; transform: scale(2.4); } }
     </style>
   </defs>
-  <rect width="1200" height="280" rx="16" fill="url(#bg)"/><rect width="1200" height="280" rx="16" fill="url(#dots)"/><rect x=".5" y=".5" width="1199" height="279" rx="16" fill="none" stroke="#1f2a44" stroke-opacity=".6"/>
-  <text class="lbl" x="60" y="52">TRAYECTORIA</text>
-  <line x1="60" y1="96" x2="1140" y2="96" stroke="#334155" stroke-width="2"/>
-  <line x1="60" y1="96" x2="1140" y2="96" stroke="url(#accentU)" stroke-width="2" opacity=".7"/>
-  <circle class="tick" cx="68" cy="96" r="7"/>
-  <text class="lbl" x="60" y="132">2020 – 2022</text>
-  <text class="h3" x="60" y="160">Mega Dulces de los Altos</text>
-<text class="body" x="60" y="186">Rutas de reparto con vehículos</text>
-<text class="body" x="60" y="206">y choferes; cajas y folios POS.</text>
-  <circle class="tick" cx="338" cy="96" r="7"/>
-  <text class="lbl" x="330" y="132">2022 – 2023</text>
-  <text class="h3" x="330" y="160">Telecable</text>
-<text class="body" x="330" y="186">Rediseño del POS “Perseo”,</text>
-<text class="body" x="330" y="206">permisos, planes y facturación.</text>
-  <circle class="tick" cx="608" cy="96" r="7"/>
-  <text class="lbl" x="600" y="132">2023 – HOY</text>
-  <text class="h3" x="600" y="160">Gobierno de Michoacán</text>
-<text class="body" x="600" y="186">Full Stack de la Mesa de</text>
-<text class="body" x="600" y="206">Servicio de la SFA.</text>
-  <circle class="tick" cx="878" cy="96" r="7"/>
-  <circle class="now" cx="878" cy="96" r="7"/>
-  <text class="lbl" x="870" y="132">HOY</text>
-  <text class="h3" x="870" y="160">Zero Digits</text>
-<text class="body" x="870" y="186">Fundador y CEO: consultoría</text>
-<text class="body" x="870" y="206">y productos propios.</text>
-  <text class="body" x="60" y="250">🎓 Ingeniería en Desarrollo y Gestión de Software · Universidad Tecnológica de Morelia</text>
+  <rect width="1200" height="300" rx="20" fill="url(#bg)"/><rect width="1200" height="300" rx="20" fill="url(#dots)"/><rect x=".5" y=".5" width="1199" height="299" rx="20" fill="none" stroke="#1f2a44"/>
+  <text class="num" x="56" y="64">04</text>
+  <text class="h2" x="92" y="66">Trayectoria</text>
+  <line x1="278" y1="57" x2="1144" y2="57" stroke="#2a3a5c" stroke-width="1"/>
+  <line x1="56" y1="122" x2="1144" y2="122" stroke="url(#gradU)" stroke-width="2" opacity=".8"/>
+  <circle cx="63" cy="122" r="7" fill="url(#grad)"/>
+  <text class="eyebrow" x="56" y="160">2020 – 2022</text>
+  <text class="h3" x="56" y="188">Mega Dulces de los Altos</text>
+  <text class="s" x="56" y="214" text-anchor="start">Rutas de reparto con vehículos</text>
+  <text class="s" x="56" y="235" text-anchor="start">y choferes; cajas y folios POS.</text>
+  <circle cx="335" cy="122" r="7" fill="url(#grad)"/>
+  <text class="eyebrow" x="328" y="160">2022 – 2023</text>
+  <text class="h3" x="328" y="188">Telecable</text>
+  <text class="s" x="328" y="214" text-anchor="start">Rediseño del POS “Perseo”,</text>
+  <text class="s" x="328" y="235" text-anchor="start">permisos, planes y facturación.</text>
+  <circle cx="607" cy="122" r="7" fill="url(#grad)"/>
+  <text class="eyebrow" x="600" y="160">2023 – HOY</text>
+  <text class="h3" x="600" y="188">Gobierno de Michoacán</text>
+  <text class="s" x="600" y="214" text-anchor="start">Full Stack de la Mesa de</text>
+  <text class="s" x="600" y="235" text-anchor="start">Servicio de la SFA.</text>
+  <circle cx="879" cy="122" r="7" fill="url(#grad)"/>
+  <circle class="now" cx="879" cy="122" r="7"/>
+  <text class="eyebrow" x="872" y="160">HOY</text>
+  <text class="h3" x="872" y="188">Zero Digits</text>
+  <text class="s" x="872" y="214" text-anchor="start">Fundador y CEO: consultoría</text>
+  <text class="s" x="872" y="235" text-anchor="start">y productos propios.</text>
+  <text class="s" x="56" y="270">Ingeniería en Desarrollo y Gestión de Software · Universidad Tecnológica de Morelia</text>
 </svg>

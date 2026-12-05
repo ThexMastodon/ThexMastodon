@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-label="¿Tienes un proceso que vive en Excel? Escríbeme a juanjesus9090@gmail.com.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f4f6ff"/></linearGradient>
+    <linearGradient id="grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14b8a6"/><stop offset="1" stop-color="#6366f1"/></linearGradient>
+    <linearGradient id="gradU" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="0"><stop offset="0" stop-color="#14b8a6"/><stop offset=".55" stop-color="#6366f1"/></linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#6366f1" stop-opacity=".28"/><stop offset="1" stop-color="#6366f1" stop-opacity="0"/></radialGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#0f172a" opacity=".07"/></pattern>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#000" flood-opacity=".10"/></filter>
+    <style>
+      .display { font: 800 64px -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Helvetica, Arial, sans-serif; fill: #0b1220; letter-spacing: -1.5px; }
+      .lead { font: 700 28px -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Helvetica, Arial, sans-serif; fill: #0b1220; letter-spacing: -.4px; }
+      .h2 { font: 700 26px -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Helvetica, Arial, sans-serif; fill: #0b1220; letter-spacing: -.3px; }
+      .h3 { font: 650 19px -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Helvetica, Arial, sans-serif; fill: #0b1220; }
+      .p { font: 400 16px -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Helvetica, Arial, sans-serif; fill: #475569; }
+      .s { font: 400 14.5px -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Helvetica, Arial, sans-serif; fill: #475569; }
+      .eyebrow { font: 600 12px ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; fill: #64748b; letter-spacing: 1.6px; }
+      .num { font: 700 13px ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; fill: #14b8a6; letter-spacing: 1px; }
+      .stat { font: 800 34px -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Helvetica, Arial, sans-serif; fill: url(#gradU); letter-spacing: -.5px; }
+      .chip { fill: #f1f5f9; stroke: #cbd5e1; stroke-width: 1; }
+      .chipt { font: 500 13.5px -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Helvetica, Arial, sans-serif; fill: #334155; }
+      .surface { fill: #ffffff; stroke: #e2e8f0; stroke-width: 1; }
+      .flow { stroke: url(#gradU); stroke-width: 2; fill: none; stroke-dasharray: 6 8; animation: dash 2.4s linear infinite; }
+      @keyframes dash { to { stroke-dashoffset: -28; } }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }.btn { fill: url(#grad); }
+      .btnt { font: 700 16px -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Helvetica, Arial, sans-serif; fill: #fff; }
+      .arrow { animation: nudge 1.8s ease-in-out infinite; }
+      @keyframes nudge { 0%,100% { transform: translateX(0); } 50% { transform: translateX(4px); } }
+    </style>
+  </defs>
+  <rect width="1200" height="240" rx="20" fill="url(#bg)"/><rect width="1200" height="240" rx="20" fill="url(#dots)"/><rect x=".5" y=".5" width="1199" height="239" rx="20" fill="none" stroke="#e2e8f0"/>
+  <circle cx="1020" cy="120" r="220" fill="url(#glow)"/>
+  <text class="num" x="56" y="72">05</text>
+  <text class="lead" x="56" y="118">¿Tienes un proceso que vive en Excel?</text>
+  <text class="p" x="56" y="154" text-anchor="start">Cuéntame cómo trabajan hoy y lo convertimos en un sistema.</text>
+  <text class="eyebrow" x="56" y="196">JUANJESUS9090@GMAIL.COM</text>
+  <rect class="btn" x="924" y="96" width="220" height="56" rx="28"/><text class="btnt" x="956" y="130">Escríbeme</text><g class="arrow"><path d="M1080 124 h22 m-8 -8 l8 8 l-8 8" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>

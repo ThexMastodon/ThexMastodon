@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" role="img" aria-label="Juan Vences, Full Stack Developer y CEO de Zero Digits. Convierto operaciones manuales en sistemas que funcionan.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f4f6ff"/></linearGradient>
+    <linearGradient id="grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14b8a6"/><stop offset="1" stop-color="#6366f1"/></linearGradient>
+    <linearGradient id="gradU" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="0"><stop offset="0" stop-color="#14b8a6"/><stop offset=".55" stop-color="#6366f1"/></linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#6366f1" stop-opacity=".28"/><stop offset="1" stop-color="#6366f1" stop-opacity="0"/></radialGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#0f172a" opacity=".07"/></pattern>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#000" flood-opacity=".10"/></filter>
+    <style>
+      .display { font: 800 64px -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Helvetica, Arial, sans-serif; fill: #0b1220; letter-spacing: -1.5px; }
+      .lead { font: 700 28px -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Helvetica, Arial, sans-serif; fill: #0b1220; letter-spacing: -.4px; }
+      .h2 { font: 700 26px -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Helvetica, Arial, sans-serif; fill: #0b1220; letter-spacing: -.3px; }
+      .h3 { font: 650 19px -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Helvetica, Arial, sans-serif; fill: #0b1220; }
+      .p { font: 400 16px -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Helvetica, Arial, sans-serif; fill: #475569; }
+      .s { font: 400 14.5px -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Helvetica, Arial, sans-serif; fill: #475569; }
+      .eyebrow { font: 600 12px ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; fill: #64748b; letter-spacing: 1.6px; }
+      .num { font: 700 13px ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; fill: #14b8a6; letter-spacing: 1px; }
+      .stat { font: 800 34px -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Helvetica, Arial, sans-serif; fill: url(#gradU); letter-spacing: -.5px; }
+      .chip { fill: #f1f5f9; stroke: #cbd5e1; stroke-width: 1; }
+      .chipt { font: 500 13.5px -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Helvetica, Arial, sans-serif; fill: #334155; }
+      .surface { fill: #ffffff; stroke: #e2e8f0; stroke-width: 1; }
+      .flow { stroke: url(#gradU); stroke-width: 2; fill: none; stroke-dasharray: 6 8; animation: dash 2.4s linear infinite; }
+      @keyframes dash { to { stroke-dashoffset: -28; } }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+      .win { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1; }
+      .bar { fill: #f8fafc; }
+      .col { fill: #f8fafc; }
+      .colh { font: 600 10.5px ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; fill: #64748b; letter-spacing: 1.2px; }
+      .skel { fill: #e2e8f0; }
+      .slot { fill: none; stroke: #cbd5e1; stroke-dasharray: 4 4; }
+      .tcard { fill: #ffffff; stroke: #cbd5e1; }
+      .ttitle { font: 600 12.5px -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Helvetica, Arial, sans-serif; fill: #0b1220; }
+      .tmeta { font: 500 10.5px ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; fill: #64748b; }
+      .mover { animation: move 9s cubic-bezier(.65,0,.35,1) infinite, fade 9s linear infinite; }
+      .status { animation: status 9s steps(1) infinite; }
+      .toast { animation: toast 9s ease-in-out infinite; opacity: 0; }
+      .toastt { font: 500 12px -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Helvetica, Arial, sans-serif; fill: #ffffff; }
+      .count { animation: count 9s steps(1) infinite; }
+      @keyframes move { 0%,22% { transform: translateX(0); } 30%,55% { transform: translateX(156px); } 63%,100% { transform: translateX(312px); } }
+      @keyframes fade { 0% { opacity: 0; } 4%,94% { opacity: 1; } 100% { opacity: 0; } }
+      @keyframes status { 0% { fill: #6366f1; } 30% { fill: #f59e0b; } 63% { fill: #22c55e; } }
+      @keyframes toast { 0%,64% { opacity: 0; transform: translateY(8px); } 68%,90% { opacity: 1; transform: translateY(0); } 95%,100% { opacity: 0; transform: translateY(8px); } }
+    </style>
+  </defs>
+  <rect width="1200" height="460" rx="20" fill="url(#bg)"/><rect width="1200" height="460" rx="20" fill="url(#dots)"/><rect x=".5" y=".5" width="1199" height="459" rx="20" fill="none" stroke="#e2e8f0"/>
+  <circle cx="930" cy="230" r="260" fill="url(#glow)"/>
+  <text class="eyebrow" x="56" y="84">FULL STACK DEVELOPER · CEO DE ZERO DIGITS</text>
+  <text class="display" x="52" y="156">Juan Vences</text>
+  <text class="lead" x="56" y="208">Convierto operaciones manuales</text>
+  <text class="lead" x="56" y="244" style="fill:url(#gradU)">en sistemas que funcionan.</text>
+  <text class="p" x="56" y="286" text-anchor="start">Tickets, puntos de venta, logística y permisos:</text>
+  <text class="p" x="56" y="310" text-anchor="start">de la hoja de cálculo a producción.</text>
+  <line x1="56" y1="346" x2="216" y2="346" stroke="#cbd5e1"/>
+  <text class="stat" x="56" y="390">~6</text>
+  <text class="s" x="56" y="414" text-anchor="start">años construyendo</text>
+  <text class="s" x="56" y="433" text-anchor="start">software</text>
+  <line x1="246" y1="346" x2="406" y2="346" stroke="#cbd5e1"/>
+  <text class="stat" x="246" y="390">3</text>
+  <text class="s" x="246" y="414" text-anchor="start">sectores: retail,</text>
+  <text class="s" x="246" y="433" text-anchor="start">telecom y gobierno</text>
+  <line x1="436" y1="346" x2="596" y2="346" stroke="#cbd5e1"/>
+  <text class="stat" x="436" y="390">1</text>
+  <text class="s" x="436" y="414" text-anchor="start">empresa fundada:</text>
+  <text class="s" x="436" y="433" text-anchor="start">Zero Digits</text>
+  <g filter="url(#shadow)"><rect class="win" x="664" y="56" width="480" height="348" rx="14"/></g>
+  <path class="bar" d="M665 92 V70 a13 13 0 0 1 13 -13 H1130 a13 13 0 0 1 13 13 V92 Z"/>
+  <line x1="664" y1="92" x2="1144" y2="92" stroke="#e2e8f0"/>
+  <circle cx="684" cy="74" r="5" fill="#ef4444" opacity=".85"/>
+  <circle cx="700" cy="74" r="5" fill="#f59e0b" opacity=".85"/>
+  <circle cx="716" cy="74" r="5" fill="#22c55e" opacity=".85"/>
+  <text class="tmeta" x="904.0" y="78" text-anchor="middle">mesa-de-servicio · vista ilustrativa</text>
+  <rect class="col" x="680" y="108" width="144" height="280" rx="10"/>
+  <text class="colh" x="692" y="130">NUEVO</text>
+  <rect class="slot" x="688" y="142" width="128" height="76" rx="8"/>
+  <rect class="tcard" x="688" y="230" width="128" height="60" rx="8"/><rect class="skel" x="698" y="244" width="94" height="8" rx="4"/><rect class="skel" x="698" y="260" width="68" height="8" rx="4"/><circle class="skel" cx="800" cy="274" r="7"/>
+  <rect class="tcard" x="688" y="300" width="128" height="60" rx="8"/><rect class="skel" x="698" y="314" width="94" height="8" rx="4"/><rect class="skel" x="698" y="330" width="68" height="8" rx="4"/><circle class="skel" cx="800" cy="344" r="7"/>
+  <rect class="col" x="836" y="108" width="144" height="280" rx="10"/>
+  <text class="colh" x="848" y="130">EN PROCESO</text>
+  <rect class="slot" x="844" y="142" width="128" height="76" rx="8"/>
+  <rect class="tcard" x="844" y="230" width="128" height="60" rx="8"/><rect class="skel" x="854" y="244" width="94" height="8" rx="4"/><rect class="skel" x="854" y="260" width="68" height="8" rx="4"/><circle class="skel" cx="956" cy="274" r="7"/>
+  <rect class="col" x="992" y="108" width="144" height="280" rx="10"/>
+  <text class="colh" x="1004" y="130">RESUELTO</text>
+  <rect class="slot" x="1000" y="142" width="128" height="76" rx="8"/>
+  <rect class="tcard" x="1000" y="230" width="128" height="60" rx="8"/><rect class="skel" x="1010" y="244" width="94" height="8" rx="4"/><rect class="skel" x="1010" y="260" width="68" height="8" rx="4"/><circle class="skel" cx="1112" cy="274" r="7"/>
+  <rect class="tcard" x="1000" y="300" width="128" height="60" rx="8"/><rect class="skel" x="1010" y="314" width="94" height="8" rx="4"/><rect class="skel" x="1010" y="330" width="68" height="8" rx="4"/><circle class="skel" cx="1112" cy="344" r="7"/>
+  <g class="mover"><rect x="688" y="142" width="128" height="76" rx="8" fill="#ffffff" stroke="url(#grad)" stroke-width="1.5"/><rect x="688" y="152" width="3" height="56" rx="1.5" fill="url(#grad)"/><text class="tmeta" x="702" y="162">#1042 · ALTA</text><text class="ttitle" x="702" y="182">Falla en caja 3</text><circle class="status" cx="706" cy="201" r="4" fill="#6366f1"/><text class="tmeta" x="716" y="205">Sucursal 3</text></g>
+  <g class="toast"><rect x="892" y="350" width="236" height="40" rx="10" fill="#0b1220"/><circle cx="912" cy="370" r="8" fill="#22c55e"/><path d="M908 370 l3 3 l5 -6" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/><text x="928" y="374" class="toastt">#1042 resuelto · aviso enviado</text></g>
+</svg>
