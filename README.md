@@ -43,7 +43,7 @@ Mi trabajo es tomar procesos que viven en hojas de cálculo, papel o registros d
 
 **Infraestructura**<br>
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=FF9900)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logoColor=FF9900)
 
 ### 💼 Trayectoria
 
