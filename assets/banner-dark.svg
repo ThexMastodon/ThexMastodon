@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Juan Vences — Full Stack Developer · CEO de Zero Digits">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#121a33"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#14b8a6"/><stop offset="1" stop-color="#6366f1"/>
+    </linearGradient>
+    <linearGradient id="accentU" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="0">
+      <stop offset="0" stop-color="#14b8a6"/><stop offset="1" stop-color="#6366f1"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#ffffff" opacity="0.06"/>
+    </pattern>
+    <style>
+      .h1 { font: 700 52px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #f8fafc; }
+      .h2 { font: 700 24px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #f8fafc; }
+      .h3 { font: 650 19px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #f8fafc; }
+      .sub { font: 500 22px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #cbd5e1; }
+      .body { font: 400 15px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #94a3b8; }
+      .tag { font: 400 18px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #94a3b8; }
+      .lbl { font: 600 12px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #64748b; letter-spacing: 1.5px; }
+      .chip { fill: #16213a; stroke: #2a3a5c; stroke-width: 1; }
+      .chipt { font: 500 14px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #cbd5e1; }
+      .card { fill: #111a2e; stroke: #1f2a44; stroke-width: 1; }
+      .flow { stroke: url(#accentU); stroke-width: 2; fill: none; stroke-dasharray: 6 8; animation: dash 2.4s linear infinite; }
+      @keyframes dash { to { stroke-dashoffset: -28; } }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+      
+      .cell { fill: #1e293b; stroke: #334155; stroke-width: 1; }
+      .on { animation: blink 4s ease-in-out infinite; }
+      .d2 { animation-delay: .6s; } .d3 { animation-delay: 1.2s; } .d4 { animation-delay: 1.8s; }
+      .node { fill: #0f172a; stroke: url(#accent); stroke-width: 2; }
+      .core { fill: url(#accent); animation: pulse 3s ease-in-out infinite; transform-origin: 1030px 150px; }
+      .ring { fill: none; stroke: #6366f1; stroke-width: 1.5; opacity: 0; animation: ring 3s ease-out infinite; transform-origin: 1030px 150px; }
+      .caret { fill: #14b8a6; animation: caret 1s steps(1) infinite; }
+      @keyframes blink { 0%,100% { fill: #1e293b; } 50% { fill: #134e4a; } }
+      @keyframes pulse { 0%,100% { transform: scale(1); } 50% { transform: scale(1.08); } }
+      @keyframes ring { 0% { opacity: .6; transform: scale(1); } 100% { opacity: 0; transform: scale(2.2); } }
+      @keyframes caret { 50% { opacity: 0; } }
+    </style>
+  </defs>
+  <rect width="1200" height="300" rx="16" fill="url(#bg)"/><rect width="1200" height="300" rx="16" fill="url(#dots)"/><rect x=".5" y=".5" width="1199" height="299" rx="16" fill="none" stroke="#1f2a44" stroke-opacity=".6"/>
+
+  <rect x="60" y="64" width="56" height="4" rx="2" fill="url(#accent)"/>
+  <text class="h1" x="60" y="128">Juan Vences</text>
+  <text class="sub" x="60" y="170">Full Stack Developer · CEO de Zero Digits</text>
+  <text class="tag" x="60" y="210">Convierto operaciones manuales en sistemas que funcionan.</text>
+  <text class="lbl" x="60" y="250">MORELIA, MICHOACÁN · MX · ~6 AÑOS DE EXPERIENCIA</text>
+  <text class="lbl" x="742" y="88">ANTES</text>
+  <rect class="cell" x="742" y="100" width="34" height="20" rx="3"/><rect class="cell on" x="780" y="100" width="34" height="20" rx="3"/><rect class="cell" x="818" y="100" width="34" height="20" rx="3"/><rect class="cell on d2" x="742" y="124" width="34" height="20" rx="3"/><rect class="cell" x="780" y="124" width="34" height="20" rx="3"/><rect class="cell on d3" x="818" y="124" width="34" height="20" rx="3"/><rect class="cell" x="742" y="148" width="34" height="20" rx="3"/><rect class="cell on d4" x="780" y="148" width="34" height="20" rx="3"/><rect class="cell" x="818" y="148" width="34" height="20" rx="3"/><rect class="cell on" x="742" y="172" width="34" height="20" rx="3"/><rect class="cell" x="780" y="172" width="34" height="20" rx="3"/><rect class="cell on d2" x="818" y="172" width="34" height="20" rx="3"/>
+  <path class="flow" d="M864 110 C 920 110, 940 150, 1000 150"/>
+  <path class="flow" d="M864 146 L 1000 150"/>
+  <path class="flow" d="M864 182 C 920 182, 940 150, 1000 150"/>
+  <text class="lbl" x="1060" y="88" text-anchor="middle">SISTEMA</text>
+  <line x1="1030" y1="150" x2="1100" y2="104" stroke="#334155" stroke-width="1.5"/>
+  <line x1="1030" y1="150" x2="1116" y2="150" stroke="#334155" stroke-width="1.5"/>
+  <line x1="1030" y1="150" x2="1100" y2="196" stroke="#334155" stroke-width="1.5"/>
+  <circle class="ring" cx="1030" cy="150" r="22"/>
+  <circle class="ring" cx="1030" cy="150" r="22" style="animation-delay:1.5s"/>
+  <circle class="core" cx="1030" cy="150" r="14"/>
+  <circle class="node" cx="1100" cy="104" r="9"/>
+  <circle class="node" cx="1116" cy="150" r="9"/>
+  <circle class="node" cx="1100" cy="196" r="9"/>
+  <text class="lbl" x="1060" y="236" text-anchor="middle">TICKETS · POS · RBAC</text>
+</svg>

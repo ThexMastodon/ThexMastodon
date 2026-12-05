@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-label="Cómo trabajo: entender, diseñar, construir, operar">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#121a33"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#14b8a6"/><stop offset="1" stop-color="#6366f1"/>
+    </linearGradient>
+    <linearGradient id="accentU" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="0">
+      <stop offset="0" stop-color="#14b8a6"/><stop offset="1" stop-color="#6366f1"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#ffffff" opacity="0.06"/>
+    </pattern>
+    <style>
+      .h1 { font: 700 52px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #f8fafc; }
+      .h2 { font: 700 24px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #f8fafc; }
+      .h3 { font: 650 19px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #f8fafc; }
+      .sub { font: 500 22px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #cbd5e1; }
+      .body { font: 400 15px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #94a3b8; }
+      .tag { font: 400 18px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #94a3b8; }
+      .lbl { font: 600 12px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #64748b; letter-spacing: 1.5px; }
+      .chip { fill: #16213a; stroke: #2a3a5c; stroke-width: 1; }
+      .chipt { font: 500 14px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #cbd5e1; }
+      .card { fill: #111a2e; stroke: #1f2a44; stroke-width: 1; }
+      .flow { stroke: url(#accentU); stroke-width: 2; fill: none; stroke-dasharray: 6 8; animation: dash 2.4s linear infinite; }
+      @keyframes dash { to { stroke-dashoffset: -28; } }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+      .num { font: 700 15px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #ffffff; }
+      .dot { fill: url(#accent); animation: pop 4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      @keyframes pop { 0%,100% { transform: scale(1); } 12% { transform: scale(1.18); } 24% { transform: scale(1); } }
+    </style>
+  </defs>
+  <rect width="1200" height="240" rx="16" fill="url(#bg)"/><rect width="1200" height="240" rx="16" fill="url(#dots)"/><rect x=".5" y=".5" width="1199" height="239" rx="16" fill="none" stroke="#1f2a44" stroke-opacity=".6"/>
+  <text class="lbl" x="60" y="52">CÓMO TRABAJO</text>
+  <path class="flow" d="M170 104 L 1030 104"/>
+  <circle cx="170" cy="104" r="26" fill="#0b1020"/><circle class="dot" cx="170" cy="104" r="22" style="animation-delay:0s"/><text class="num" x="170" y="109" text-anchor="middle">01</text>
+  <text class="h3" x="170" y="160" text-anchor="middle">Entender</text>
+  <text class="body" x="170" y="186" text-anchor="middle">Mapeo cómo se trabaja hoy:</text>
+  <text class="body" x="170" y="206" text-anchor="middle">hojas, papel, pasos a mano.</text>
+  <circle cx="457" cy="104" r="26" fill="#0b1020"/><circle class="dot" cx="457" cy="104" r="22" style="animation-delay:1s"/><text class="num" x="457" y="109" text-anchor="middle">02</text>
+  <text class="h3" x="457" y="160" text-anchor="middle">Diseñar</text>
+  <text class="body" x="457" y="186" text-anchor="middle">Modelo datos, roles y flujos</text>
+  <text class="body" x="457" y="206" text-anchor="middle">antes de escribir código.</text>
+  <circle cx="743" cy="104" r="26" fill="#0b1020"/><circle class="dot" cx="743" cy="104" r="22" style="animation-delay:2s"/><text class="num" x="743" y="109" text-anchor="middle">03</text>
+  <text class="h3" x="743" y="160" text-anchor="middle">Construir</text>
+  <text class="body" x="743" y="186" text-anchor="middle">Frontend, backend y base de</text>
+  <text class="body" x="743" y="206" text-anchor="middle">datos, de punta a punta.</text>
+  <circle cx="1030" cy="104" r="26" fill="#0b1020"/><circle class="dot" cx="1030" cy="104" r="22" style="animation-delay:3s"/><text class="num" x="1030" y="109" text-anchor="middle">04</text>
+  <text class="h3" x="1030" y="160" text-anchor="middle">Operar</text>
+  <text class="body" x="1030" y="186" text-anchor="middle">Despliego, doy soporte y</text>
+  <text class="body" x="1030" y="206" text-anchor="middle">mejoro con el uso real.</text>
+</svg>
